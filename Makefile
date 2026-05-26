@@ -85,7 +85,7 @@ rpm-build:
 	sudo dnf install rpm-build python3-hatchling python3-build
 	@echo ""
 	@echo "Building source distribution..."
-	python3 -m build --sdist
+	/usr/bin/python3 -m build --sdist
 	@echo ""
 	@echo "Building RPM..."
 	rpmbuild -ba packaging/rpm/markitdown-gui.spec \
@@ -96,7 +96,9 @@ rpm-build:
 
 rpm-install:
 	@echo "Installing RPM..."
-	sudo dnf install rpmbuild/RPMS/noarch/markitdown-gui-*.noarch.rpm
+	sudo dnf install -y rpmbuild/RPMS/noarch/markitdown-gui-*.noarch.rpm
+	@echo "Patching shebang (remove -sP flag added by RPM build)..."
+	sudo sed -i 's|/usr/bin/python3 -sP|/usr/bin/python3|' /usr/bin/markitdown-gui
 	@echo ""
 	@echo "✓ RPM installed. Run: markitdown-gui"
 
