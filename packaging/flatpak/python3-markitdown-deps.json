@@ -1,0 +1,21 @@
+[
+  {
+    "name": "python3-markitdown-deps",
+    "buildsystem": "simple",
+    "build-commands": [
+      "pip3 install --no-index --find-links=. --prefix=/app 'markitdown[pdf,docx,pptx,xlsx]' Markdown"
+    ],
+    "sources": [
+      {
+        "type": "file",
+        "url": "https://files.pythonhosted.org/packages/source/m/markitdown/markitdown-0.10.0.tar.gz",
+        "sha256": "placeholder-sha256-from-pip-download"
+      },
+      {
+        "type": "file",
+        "url": "https://files.pythonhosted.org/packages/source/M/Markdown/Markdown-3.5.1.tar.gz",
+        "sha256": "placeholder-sha256-from-pip-download"
+      }
+    ]
+  }
+]

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.sebaszap123-dev.MarkItDownGUI</id>
+  <name>MarkItDown GUI</name>
+  <summary>Convert documents to Markdown</summary>
+  <description>
+    <p>
+      A simple, user-friendly desktop application that converts PDF, Word
+      documents, PowerPoint presentations, Excel spreadsheets, and other
+      file formats directly to Markdown. No need to use the command line—
+      just drag and drop files or open them through the file picker.
+    </p>
+    <p>Features:</p>
+    <ul>
+      <li>Drag-and-drop file support</li>
+      <li>Support for PDF, DOCX, PPTX, XLSX, and more</li>
+      <li>Live Markdown preview</li>
+      <li>Syntax-highlighted editor</li>
+      <li>Batch conversion mode</li>
+      <li>Native GTK4 application with Wayland support</li>
+    </ul>
+  </description>
+
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+
+  <url type="homepage">https://github.com/sebaszap123-dev/markitdown-gui</url>
+  <url type="bugtracker">https://github.com/sebaszap123-dev/markitdown-gui/issues</url>
+
+  <content_rating type="oars-1.1" />
+
+  <screenshots>
+    <screenshot type="default">
+      <image type="source">https://raw.githubusercontent.com/sebaszap123-dev/markitdown-gui/main/screenshots/main.png</image>
+      <caption>Main window with file list, editor, and preview panels</caption>
+    </screenshot>
+  </screenshots>
+
+  <releases>
+    <release version="0.1.0" date="2026-05-25">
+      <description>
+        <p>Initial release of MarkItDown GUI</p>
+      </description>
+    </release>
+  </releases>
+</component>

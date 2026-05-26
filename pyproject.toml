@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "markitdown-gui"
+version = "0.1.0"
+description = "GTK4 GUI for MarkItDown document-to-Markdown converter"
+requires-python = ">=3.12"
+dependencies = [
+    "markitdown[pdf,docx,pptx,xlsx]",
+    "Markdown>=3.5",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "black", "mypy"]
+
+[project.scripts]
+markitdown-gui = "markitdown_gui.__main__:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/markitdown_gui"]
+
+[tool.hatch.build.targets.sdist]
+exclude = [
+    ".flatpak-builder/",
+    "build-dir/",
+    "rpmbuild/",
+    "dist/",
+]

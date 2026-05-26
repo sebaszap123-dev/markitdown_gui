@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=MarkItDown GUI
+Comment=Convert documents to Markdown
+Exec=markitdown-gui %F
+Icon=io.github.sebaszap123-dev.MarkItDownGUI
+Terminal=false
+Type=Application
+Categories=Office;Utility;
+MimeType=application/pdf;application/vnd.openxmlformats-officedocument.wordprocessingml.document;application/vnd.openxmlformats-officedocument.presentationml.presentation;application/vnd.openxmlformats-officedocument.spreadsheetml.sheet;application/vnd.ms-excel;text/html;application/epub+zip;application/json;text/csv;
+StartupNotify=true
+StartupWMClass=markitdown-gui

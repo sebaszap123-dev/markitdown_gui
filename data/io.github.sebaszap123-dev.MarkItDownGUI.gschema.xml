@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="markitdown-gui">
+  <schema id="io.github.sebaszap123-dev.MarkItDownGUI" path="/io/github/sebaszap123-dev/MarkItDownGUI/" gettext-domain="markitdown-gui">
+    <key name="window-width" type="i">
+      <default>1200</default>
+      <summary>Window width</summary>
+      <description>Width of the main window</description>
+    </key>
+    <key name="window-height" type="i">
+      <default>800</default>
+      <summary>Window height</summary>
+      <description>Height of the main window</description>
+    </key>
+    <key name="window-maximized" type="b">
+      <default>false</default>
+      <summary>Window maximized state</summary>
+      <description>Whether the window was maximized on last close</description>
+    </key>
+    <key name="editor-paned-position" type="i">
+      <default>600</default>
+      <summary>Editor paned position</summary>
+      <description>Position of the editor/preview paned divider</description>
+    </key>
+  </schema>
+</schemalist>

@@ -1,0 +1,32 @@
+# Build outputs
+dist/
+build/
+build-dir/
+rpmbuild/
+*.egg-info/
+*.tar.gz
+*.whl
+*.rpm
+
+# Flatpak
+.flatpak-builder/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.so
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~

@@ -1,0 +1,53 @@
+{
+  "app-id": "io.github.sebaszap123dev.MarkItDownGUI",
+  "runtime": "org.gnome.Platform",
+  "runtime-version": "47",
+  "sdk": "org.gnome.Sdk",
+  "command": "markitdown-gui",
+  "finish-args": [
+    "--share=ipc",
+    "--socket=wayland",
+    "--socket=fallback-x11",
+    "--device=dri",
+    "--filesystem=home",
+    "--env=GDK_BACKEND=wayland,x11",
+    "--env=PYTHONPATH=/app/lib/python3.11/site-packages"
+  ],
+  "build-options": {
+    "env": {
+      "PIP_DISABLE_PIP_VERSION_CHECK": "1"
+    }
+  },
+  "modules": [
+    {
+      "name": "python3-markitdown-deps",
+      "buildsystem": "simple",
+      "build-commands": [
+        "pip3 install --no-index --find-links=. --prefix=/app markitdown[pdf,docx,pptx,xlsx] Markdown"
+      ],
+      "sources": [
+        {
+          "type": "file",
+          "path": "python3-markitdown-deps.json"
+        }
+      ]
+    },
+    {
+      "name": "markitdown-gui",
+      "buildsystem": "simple",
+      "build-commands": [
+        "pip3 install --no-build-isolation --prefix=/app .",
+        "install -Dm644 data/io.github.sebaszap123dev.MarkItDownGUI.desktop /app/share/applications/io.github.sebaszap123dev.MarkItDownGUI.desktop",
+        "install -Dm644 data/io.github.sebaszap123dev.MarkItDownGUI.appdata.xml /app/share/metainfo/io.github.sebaszap123dev.MarkItDownGUI.appdata.xml",
+        "install -Dm644 data/icons/hicolor/scalable/apps/io.github.sebaszap123dev.MarkItDownGUI.svg /app/share/icons/hicolor/scalable/apps/io.github.sebaszap123dev.MarkItDownGUI.svg",
+        "glib-compile-schemas /app/share/glib-2.0/schemas/"
+      ],
+      "sources": [
+        {
+          "type": "dir",
+          "path": "../.."
+        }
+      ]
+    }
+  ]
+}
